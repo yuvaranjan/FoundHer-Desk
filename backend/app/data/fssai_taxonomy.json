@@ -1,0 +1,327 @@
+{
+  "kobs": [
+    {
+      "kob_group": "Food Services",
+      "kind_of_business": "Food Vending Establishment",
+      "radio_name": "135",
+      "tamil_label": "கிளவுட் கிச்சன் / வீட்டு உணவு டெலிவரி",
+      "tanglish_label": "Cloud Kitchen / Home Tiffin / Delivery (Food Vending Establishment)",
+      "keywords": ["cloud kitchen", "swiggy", "zomato", "online delivery", "home kitchen", "tiffin", "dabba", "canteen", "veetu saapadu", "lunch", "dinner", "breakfast", "meal", "meals", "biryani", "mess", "food vending", "சாப்பாடு", "டிபன்", "பிரியாணி", "வீட்டு சமையல்", "கிளவுட் கிச்சன்"]
+    },
+    {
+      "kob_group": "Manufacturer",
+      "kind_of_business": "General Manufacturing",
+      "radio_name": "105",
+      "tamil_label": "வீட்டு உணவு தயாரிப்பாளர் (பேக்கேஜிங்)",
+      "tanglish_label": "Home Food Manufacturer / Packaged Bakery, Pickles, Snacks",
+      "keywords": ["pickle", "oorugai", "thokku", "podi", "masala", "murukku", "mixture", "snacks", "sweets", "ladoo", "halwa", "cake", "bakery", "brownie", "cookies", "maavu", "batter", "flour", "appalam", "papad", "jam", "honey", "chocolate", "manufacture", "making", "packaged", "ஊறுகாய்", "பொடி", "மசாலா", "முறுக்கு", "மாவு", "கேக்"]
+    },
+    {
+      "kob_group": "Manufacturer",
+      "kind_of_business": "Dairy units",
+      "radio_name": "101",
+      "tamil_label": "பால் மற்றும் பால் பொருட்கள் தயாரிப்பு",
+      "tanglish_label": "Dairy Unit (Milk, Ghee, Paneer, Curd)",
+      "keywords": ["dairy", "milk unit", "paneer making", "ghee making", "khoya", "palgova", "பால் பண்ணை"]
+    },
+    {
+      "kob_group": "Manufacturer",
+      "kind_of_business": "Vegetable oil and processing units",
+      "radio_name": "102",
+      "tamil_label": "மரசெக்கு எண்ணெய் தயாரிப்பு",
+      "tanglish_label": "Cold-Pressed / Chekku Oil Unit",
+      "keywords": ["marachekku", "chekku", "oil mill", "oil processing", "cold pressed oil", "மரசெக்கு"]
+    },
+    {
+      "kob_group": "Manufacturer",
+      "kind_of_business": "Fish and Fish Products",
+      "radio_name": "152",
+      "tamil_label": "மீன் மற்றும் கருவாடு பதப்படுத்துதல்",
+      "tanglish_label": "Fish / Dry Fish Processing",
+      "keywords": ["fish processing", "dry fish processing", "karuvadu unit", "prawn processing"]
+    },
+    {
+      "kob_group": "Food Services",
+      "kind_of_business": "Petty Retailer of snacks/tea shops",
+      "radio_name": "",
+      "tamil_label": "டீ கடை / சிற்றுண்டி ஸ்டால்",
+      "tanglish_label": "Tea Shop / Snacks Stall",
+      "keywords": ["tea shop", "tea kadai", "stall", "bajji", "bonda", "chat", "pani puri", "juice stall", "ஸ்டால்", "டீ கடை"]
+    },
+    {
+      "kob_group": "Food Services",
+      "kind_of_business": "Hawker",
+      "radio_name": "",
+      "tamil_label": "நடமாடும் உணவு வண்டி",
+      "tanglish_label": "Mobile Food Cart / Hawker",
+      "keywords": ["hawker", "cart", "pushcart", "vandi", "mobile vendor", "street vendor", "நடமாடும்", "வண்டி"]
+    },
+    {
+      "kob_group": "Food Services",
+      "kind_of_business": "Restaurants",
+      "radio_name": "119",
+      "tamil_label": "உணவகம் / ஹோட்டல்",
+      "tanglish_label": "Restaurant / Dine-in Eatery",
+      "keywords": ["restaurant", "dine in", "dhaba", "hotel dining", "eatery", "உணவகம்"]
+    },
+    {
+      "kob_group": "Food Services",
+      "kind_of_business": "Club/Canteen",
+      "radio_name": "136",
+      "tamil_label": "கேன்டீன் / கிளப்",
+      "tanglish_label": "Club / Office / College Canteen",
+      "keywords": ["club", "office canteen", "college canteen", "hostel mess"]
+    },
+    {
+      "kob_group": "Food Services",
+      "kind_of_business": "Caterer",
+      "radio_name": "",
+      "tamil_label": "கேட்டரிங் சேவை",
+      "tanglish_label": "Event Catering",
+      "keywords": ["catering", "caterer", "event food", "marriage catering", "கேட்டரிங்"]
+    },
+    {
+      "kob_group": "Trade/Retail",
+      "kind_of_business": "Retailer",
+      "radio_name": "",
+      "tamil_label": "மளிகை / சில்லறை விற்பனை கடை",
+      "tanglish_label": "Retail Shop / Grocery / Reseller",
+      "keywords": ["shop", "store", "retail", "retailer", "kadai", "maligai", "grocery", "resell", "reselling", "provision", "மளிகை", "கடை"]
+    },
+    {
+      "kob_group": "Trade/Retail",
+      "kind_of_business": "Direct Seller",
+      "radio_name": "153",
+      "tamil_label": "நேரடி விற்பனையாளர்",
+      "tanglish_label": "Direct Seller",
+      "keywords": ["direct seller", "direct selling"]
+    },
+    {
+      "kob_group": "Trade/Retail",
+      "kind_of_business": "Wholesaler",
+      "radio_name": "113",
+      "tamil_label": "மொத்த விற்பனையாளர்",
+      "tanglish_label": "Wholesaler",
+      "keywords": ["wholesale", "wholesaler", "bulk trader"]
+    },
+    {
+      "kob_group": "Trade/Retail",
+      "kind_of_business": "Distributor",
+      "radio_name": "115",
+      "tamil_label": "விநியோகஸ்தர்",
+      "tanglish_label": "Distributor",
+      "keywords": ["distributor", "distribution", "agency"]
+    },
+    {
+      "kob_group": "Trade/Retail",
+      "kind_of_business": "Storage (Except Controlled Atmosphere and Cold)",
+      "radio_name": "110",
+      "tamil_label": "உணவு சேமிப்பு கிடங்கு",
+      "tanglish_label": "Dry Storage / Godown",
+      "keywords": ["godown", "warehouse", "storage"]
+    }
+  ],
+  "categories": [
+    {
+      "code": "01",
+      "official_name": "Dairy products and analogues, excluding products of food category 2.0",
+      "tamil_name": "பால் மற்றும் பால் பொருட்கள்",
+      "tanglish_summary": "Paal, Thayir, Neyyi, Paneer, Vennai",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "Dairy units",
+      "restricted_for_basic": false,
+      "subcategories": ["01.1 Milk and dairy-based drinks", "01.2 Fermented milk products (curd/yogurt)", "01.6 Cheese and paneer", "01.7 Dairy-based desserts"],
+      "synonyms": ["milk", "paal", "curd", "thayir", "yogurt", "paneer", "butter", "vennai", "ghee", "neyyi", "nei", "cheese", "buttermilk", "mor", "lassi", "khoya", "palgova", "பால்", "தயிர்", "நெய்", "வெண்ணெய்", "பன்னீர்", "மோர்", "பால்கோவா"]
+    },
+    {
+      "code": "02",
+      "official_name": "Fats and oils, and fat emulsions",
+      "tamil_name": "எண்ணெய் மற்றும் கொழுப்பு வகைகள்",
+      "tanglish_summary": "Marachekku Ennai, Nallennai, Thengai Ennai",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "Vegetable oil and processing units",
+      "restricted_for_basic": false,
+      "subcategories": ["02.1 Fats and oils essentially free from water (vegetable oil, cold-pressed oil)", "02.2 Fat emulsions (margarine, spreads)"],
+      "synonyms": ["oil", "ennai", "marachekku", "chekku oil", "cold pressed oil", "gingelly oil", "nallennai", "sesame oil", "coconut oil", "thengai ennai", "groundnut oil", "kadalai ennai", "mustard oil", "margarine", "எண்ணெய்", "மரசெக்கு", "நல்லெண்ணெய்", "தேங்காய் எண்ணெய்", "கடலை எண்ணெய்"]
+    },
+    {
+      "code": "03",
+      "official_name": "Edible ices, including sherbet and sorbet",
+      "tamil_name": "ஐஸ்கிரீம் மற்றும் குல்பி வகைகள்",
+      "tanglish_summary": "Ice cream, Kulfi, Popsicle, Sherbet",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "General Manufacturing",
+      "restricted_for_basic": false,
+      "subcategories": ["03.0 Edible ices"],
+      "synonyms": ["ice cream", "kulfi", "popsicle", "ice candy", "semiya ice", "sorbet", "sherbet", "gelato", "ஐஸ்கிரீம்", "குல்பி"]
+    },
+    {
+      "code": "04",
+      "official_name": "Fruits and vegetables (including mushrooms, pulses, legumes, nuts and seeds)",
+      "tamil_name": "பழம், காய்கறி, ஊறுகாய், ஜாம் மற்றும் உலர் பழங்கள்",
+      "tanglish_summary": "Oorugai, Thokku, Jam, Vadagam, Nuts & Seeds",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "General Manufacturing",
+      "restricted_for_basic": false,
+      "subcategories": ["04.1 Fruits (jams, preserves, dried fruits)", "04.2 Vegetables (pickles, thokku, vadagam, dehydrated veggies, peanut butter)"],
+      "synonyms": ["pickle", "pickles", "oorugai", "urugai", "avakkai", "manga oorugai", "lemon pickle", "thokku", "tomato thokku", "garlic pickle", "jam", "fruit jam", "marmalade", "chutney", "dry fruits", "nuts", "peanut butter", "vadagam", "vathal", "sundakkai vathal", "ஊறுகாய்", "மாங்காய் ஊறுகாய்", "தொக்கு", "ஜாம்", "வடகம்", "வத்தல்", "உலர் பழங்கள்"]
+    },
+    {
+      "code": "05",
+      "official_name": "Confectionery",
+      "tamil_name": "சாக்லேட் மற்றும் மிட்டாய் வகைகள்",
+      "tanglish_summary": "Homemade Chocolates, Mittai, Candies",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "General Manufacturing",
+      "restricted_for_basic": false,
+      "subcategories": ["05.1 Cocoa products and chocolates", "05.2 Sugar confectionery (candies, toffees)"],
+      "synonyms": ["chocolate", "chocolates", "homemade chocolate", "candy", "candies", "mittai", "toffee", "fudge", "lollipop", "chewing gum", "சாக்லேட்", "மிட்டாய்"]
+    },
+    {
+      "code": "06",
+      "official_name": "Cereals and cereal products, flours, starches, and pulses",
+      "tamil_name": "தானிய மாவு, இட்லி மாவு, சத்து மாவு மற்றும் அப்பளம்",
+      "tanglish_summary": "Idli/Dosa Maavu, Sathu Maavu, Millet Flour, Appalam",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "General Manufacturing",
+      "restricted_for_basic": false,
+      "subcategories": ["06.2 Flours and starches (ragi, millet, rice, wheat)", "06.4 Pasta, noodles, vermicelli, appalam", "06.5 Cereal/pulse batters (idli/dosa batter)"],
+      "synonyms": ["idli batter", "dosa batter", "idli maavu", "dosa maavu", "maavu", "batter", "sathu maavu", "health mix", "ragi flour", "kelvaragu", "millet flour", "sirudhaniyam", "kambu", "thinai", "wheat flour", "rice flour", "appalam", "papad", "semiya", "vermicelli", "noodles", "pasta", "poha", "aval", "இட்லி மாவு", "தோசை மாவு", "சத்து மாவு", "ராகி மாவு", "சிறுதானிய மாவு", "அப்பளம்", "சேமியா"]
+    },
+    {
+      "code": "07",
+      "official_name": "Bakery products",
+      "tamil_name": "பேக்கரி பொருட்கள் (கேக், பிஸ்கட், பிரெட்)",
+      "tanglish_summary": "Cake, Brownie, Cookies, Biscuit, Bread, Bun",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "General Manufacturing",
+      "restricted_for_basic": false,
+      "subcategories": ["07.1 Bread and ordinary bakery wares (bun, rusk, pav)", "07.2 Fine bakery wares (cakes, brownies, cookies, biscuits, pastries)"],
+      "synonyms": ["cake", "cakes", "birthday cake", "cupcake", "brownie", "brownies", "cookie", "cookies", "biscuit", "biscuits", "bread", "bun", "rusk", "pastry", "pastries", "muffin", "donut", "bakery", "home bakery", "plum cake", "கேக்", "பிஸ்கட்", "பிரெட்", "பன்", "ரஸ்க்", "பிரவுனி"]
+    },
+    {
+      "code": "08",
+      "official_name": "Meat and meat products including poultry",
+      "tamil_name": "இறைச்சி மற்றும் கோழி இறைச்சி பொருட்கள்",
+      "tanglish_summary": "Chicken/Mutton Pickles, Marinated Meat, Sausages",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "General Manufacturing",
+      "restricted_for_basic": false,
+      "subcategories": ["08.2 Processed meat and poultry products"],
+      "synonyms": ["meat", "chicken", "mutton", "poultry", "chicken pickle", "mutton pickle", "marinated chicken", "sausage", "nuggets", "கறி", "சிக்கன்", "மட்டன்", "இறைச்சி"]
+    },
+    {
+      "code": "09",
+      "official_name": "Fish and fish products, including molluscs and crustaceans",
+      "tamil_name": "மீன், கருவாடு மற்றும் கடல் உணவுகள்",
+      "tanglish_summary": "Karuvadu, Dry Fish, Prawn Pickle, Fish Cutlet",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "Fish and Fish Products",
+      "restricted_for_basic": false,
+      "subcategories": ["09.2 Processed fish and fishery products (dried fish, pickles)"],
+      "synonyms": ["fish", "meen", "karuvadu", "dry fish", "dried fish", "prawn", "prawn pickle", "fish pickle", "seafood", "crab", "மீன்", "கருவாடு", "இறால்"]
+    },
+    {
+      "code": "10",
+      "official_name": "Eggs and egg products",
+      "tamil_name": "முட்டை மற்றும் முட்டை பொருட்கள்",
+      "tanglish_summary": "Muttai, Egg Powder, Preserved Eggs",
+      "default_kob_group": "Trade/Retail",
+      "default_kob": "Retailer",
+      "restricted_for_basic": false,
+      "subcategories": ["10.1 Fresh eggs", "10.2 Egg products"],
+      "synonyms": ["egg", "eggs", "muttai", "country egg", "naatu kozhi muttai", "egg powder", "முட்டை"]
+    },
+    {
+      "code": "11",
+      "official_name": "Sweeteners, including honey",
+      "tamil_name": "தேன், கருப்பட்டி, நாட்டுச்சர்க்கரை மற்றும் இனிப்பூட்டிகள்",
+      "tanglish_summary": "Then (Honey), Karupatti, Naatu Sakkarai, Vellam",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "General Manufacturing",
+      "restricted_for_basic": false,
+      "subcategories": ["11.1 Refined and raw sugars (jaggery, palm jaggery)", "11.5 Honey"],
+      "synonyms": ["honey", "then", "karupatti", "palm jaggery", "jaggery", "vellam", "naatu sakkarai", "brown sugar", "cane sugar", "syrup", "panangkarkandu", "தேன்", "கருப்பட்டி", "வெல்லம்", "நாட்டுச்சர்க்கரை", "பனங்கற்கண்டு"]
+    },
+    {
+      "code": "12",
+      "official_name": "Salts, spices, soups, sauces, salads and protein products",
+      "tamil_name": "மசாலா பொடிகள், இட்லி பொடி, சாம்பார் பொடி மற்றும் சாஸ்கள்",
+      "tanglish_summary": "Sambar Podi, Idli Podi, Masala, Spices, Sauce",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "General Manufacturing",
+      "restricted_for_basic": false,
+      "subcategories": ["12.2 Herbs, spices, seasonings, and condiments (masala powders, podi)", "12.5 Soups and broths", "12.6 Sauces and gravies"],
+      "synonyms": ["podi", "idli podi", "paruppu podi", "sambar podi", "rasam podi", "curry powder", "masala", "masala powder", "garam masala", "biryani masala", "chicken masala", "chilli powder", "turmeric powder", "manjal thool", "coriander powder", "spices", "pepper", "sauce", "vinegar", "soup mix", "பொடிகள்", "இட்லி பொடி", "சாம்பார் பொடி", "ரசப்பொடி", "மசாலா", "மிளகாய் தூள்", "மஞ்சள் தூள்"]
+    },
+    {
+      "code": "13",
+      "official_name": "Foodstuffs intended for particular nutritional uses",
+      "tamil_name": "சிறப்பு ஊட்டச்சத்து / குழந்தை உணவு / சப்ளிமெண்ட்ஸ்",
+      "tanglish_summary": "Baby Food, Infant Formula, Protein Supplement (Special Review)",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "Food or Health Supplements and Nutraceuticals etc.",
+      "restricted_for_basic": true,
+      "subcategories": ["13.1 Infant formulae", "13.3 Dietetic foods", "13.6 Food supplements"],
+      "synonyms": ["infant formula", "baby food", "cerelac", "protein powder", "whey protein", "weight loss supplement", "dietary supplement", "nutraceutical", "medical nutrition", "குழந்தை உணவு", "புரோட்டீன் பவுடர்"]
+    },
+    {
+      "code": "14",
+      "official_name": "Beverages, excluding dairy products",
+      "tamil_name": "குளிர்பானங்கள், பழச்சாறு, காபி மற்றும் டீ",
+      "tanglish_summary": "Sarbath, Juice, Filter Coffee Powder, Sukku Malli, Tea",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "General Manufacturing",
+      "restricted_for_basic": false,
+      "subcategories": ["14.1 Non-alcoholic beverages (fruit juices, sarbath, squash, coffee, tea, herbal infusions)"],
+      "synonyms": ["juice", "fruit juice", "sarbath", "nannari sarbath", "squash", "lemon juice", "rose milk syrup", "coffee", "coffee powder", "filter coffee", "coffee decoction", "tea", "tea powder", "sukku malli", "sukku coffee", "kashayam", "herbal tea", "பழச்சாறு", "சர்பத்", "நன்னாரி", "காபி", "டீ", "சுக்கு மல்லி"]
+    },
+    {
+      "code": "15",
+      "official_name": "Ready-to-eat savouries",
+      "tamil_name": "உடனடி நொறுக்குத் தீனி (சிப்ஸ், பாப்கார்ன்)",
+      "tanglish_summary": "Extruded Chips, Popcorn, Coated Nuts",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "General Manufacturing",
+      "restricted_for_basic": false,
+      "subcategories": ["15.1 Snacks - potato, cereal, flour or starch based", "15.2 Processed nuts"],
+      "synonyms": ["potato chips", "chips", "wafer", "wafers", "popcorn", "masala peanuts", "coated nuts", "corn puffs", "extruded snacks", "சிப்ஸ்", "பாப்கார்ன்"]
+    },
+    {
+      "code": "16",
+      "official_name": "Prepared Foods",
+      "tamil_name": "சமைத்த உணவுகள் / வீட்டு சாப்பாடு / கிளவுட் கிச்சன்",
+      "tanglish_summary": "Veetu Saapadu, Tiffin, Lunch Box, Biryani, Cloud Kitchen",
+      "default_kob_group": "Food Services",
+      "default_kob": "Food Vending Establishment",
+      "restricted_for_basic": false,
+      "subcategories": ["16.0 Prepared composite meals, tiffins, curries, rice dishes, sandwiches"],
+      "synonyms": ["prepared food", "cooked food", "cooked meals", "veetu saapadu", "saapadu", "tiffin", "idli", "dosa", "pongal", "chapati", "parotta", "lunch box", "dabba", "catering", "cloud kitchen", "home kitchen", "biryani", "meals", "sambar rice", "curd rice", "variety rice", "sandwich", "roll", "momos", "சமைத்த உணவு", "வீட்டு சாப்பாடு", "டிபன்", "மதிய உணவு", "பிரியாணி", "கிளவுட் கிச்சன்"]
+    },
+    {
+      "code": "18",
+      "official_name": "Indian Sweets and Indian Snacks & Savouries products",
+      "tamil_name": "இந்திய இனிப்புகள் மற்றும் கார வகைகள்",
+      "tanglish_summary": "Murukku, Mixture, Ladoo, Mysore Pak, Halwa, Instant Mix",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "General Manufacturing",
+      "restricted_for_basic": false,
+      "subcategories": [
+        "18.1 Indian Sweets (18.1.1 Milk sweets, 18.1.2 Flour sweets: Ladoo/Halwa/Mysore Pak, 18.1.3 Chikki/Ellu urundai, 18.1.4 Sohan papdi)",
+        "18.2 Indian Snacks & Savouries (18.2.1 Murukku/Sev/Mixture/Thattai/Seedai, 18.2.2 Banana chips, 18.2.4 Ready-to-cook instant mixes)"
+      ],
+      "synonyms": ["murukku", "thenkuzhal", "kai murukku", "mixture", "madras mixture", "karasev", "sev", "boondi", "oma podi", "thattai", "seedai", "ribbon pakoda", "namkeen", "bhujia", "banana chips", "nendran chips", "ladoo", "laddu", "boondi ladoo", "rava ladoo", "besan ladoo", "mysore pak", "halwa", "thirunelveli halwa", "athirasam", "adhirasam", "jangiri", "jalebi", "gulab jamun", "barfi", "peda", "chikki", "kadalai mittai", "ellu urundai", "paniyaram", "kozhukattai", "instant dosa mix", "instant pongal mix", "gulab jamun mix", "payasam mix", "indian sweets", "indian snacks", "savouries", "முறுக்கு", "மிக்சர்", "தட்டை", "சீடை", "லட்டு", "மைசூர் பாக்", "அல்வா", "அதிரசம்", "கடலை மிட்டாய்", "வாழைக்காய் சிப்ஸ்", "இனிப்பு", "காரம்"]
+    },
+    {
+      "code": "99",
+      "official_name": "Substances added to food",
+      "tamil_name": "உணவு சேர்க்கை பொருட்கள் (எசன்ஸ், ஈஸ்ட், பேக்கிங் பவுடர்)",
+      "tanglish_summary": "Baking Powder, Flavouring, Yeast, Food Additives",
+      "default_kob_group": "Manufacturer",
+      "default_kob": "General Manufacturing",
+      "restricted_for_basic": false,
+      "subcategories": ["99.1 Food additives, flavourings, processing aids"],
+      "synonyms": ["baking powder", "baking soda", "yeast", "vanilla essence", "food colour", "food additive", "preservative", "citric acid", "பேக்கிங் பவுடர்", "ஈஸ்ட்"]
+    }
+  ]
+}
